@@ -28,8 +28,7 @@
 
 #define	iswhite(c)	((c) == ' ' || (c) == '\t')
 
-
-#undef tolower 
+#undef tolower
 #if 1
 #define	tolower(c)	(lower_array[c])
 extern char lower_array[];
